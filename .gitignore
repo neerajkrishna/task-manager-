@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AI assistant config files
+CLAUDE.md
+AGENTS.md
+
+/app/generated/prisma
